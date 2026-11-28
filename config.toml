@@ -1,0 +1,27 @@
+# Paperhound runtime config (TOML). Copy to your own values; the
+# defaults are a small, fast demo-sized run a judge can finish in
+# minutes. No secrets here -- API keys live in .env, never in git.
+
+topics = [
+  "retrieval-augmented generation",
+  "AI agent safety",
+]
+
+# How many of the newest papers to take per topic, per run.
+max_results_per_topic = 3
+
+[budgets]
+# Hard caps, enforced in code. Hitting one is a clean stop, not a crash.
+max_papers_per_run = 6
+max_mb_per_run = 60
+max_mb_per_paper = 15
+max_minutes_per_run = 10
+
+library_dir = "library"
+inbox_dir = "inbox"
+poll_interval_minutes = 60
+
+[llm]
+# Used only when GEMINI_API_KEY is set in the environment.
+# Without a key the agent uses its deterministic summariser.
+model = "gemini-3-flash-preview"

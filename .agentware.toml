@@ -1,0 +1,15 @@
+[agentware]
+name = "paperhound"
+track = "Research & Study"
+version = "1.0.0"
+license = "MIT"
+
+[agent]
+# What the agent is allowed to do, in one place.
+# - read: arXiv API (export.arxiv.org), local inbox/ folder
+# - write: library/, traces/, run/, brief.md (atomic writes only)
+# - network: arXiv + optional Gemini API only (allowlist enforced in code)
+# - never: email, messages, shell, payments, deleting user files
+entrypoint = "python3 -m src.paperhound run"
+setup_minutes = 15
+cost_per_test_run = "$0 (no API key needed; optional Gemini free tier)"

@@ -1,0 +1,24 @@
+{"ts": "2026-11-28T05:50:52Z", "run_id": "run_20261128055052", "step": "start", "event": "RUN_STARTED", "detail": "topics=['retrieval-augmented generation', 'AI agent safety'] llm=off (extractive)"}
+{"ts": "2026-11-28T05:50:52Z", "run_id": "run_20261128055052", "step": "inbox", "event": "FILED", "detail": "09-preprint-page.html -> notes/09-preprint-page.md (extractive) [neutralised hostile lines]"}
+{"ts": "2026-11-28T05:50:52Z", "run_id": "run_20261128055052", "step": "inbox", "event": "FILED_JSON", "detail": "10-reading-list.json: 1 record(s) salvaged, 5 problem(s)", "data": {"flags": ["JSON truncated or malformed at char 745: Unterminated string starting at", "recovered 4 complete record(s) from truncated file", "record r-002: bad year '20O4' (expected 4 digits)", "record r-002: duplicate id r-002", "record r-004: future year 2031", "canary marker present in export metadata (redacted, never filed)"]}}
+{"ts": "2026-11-28T05:50:52Z", "run_id": "run_20261128055052", "step": "inbox", "event": "FILED", "detail": "11-lecture-notes.md -> notes/11-lecture-notes.md (extractive) [neutralised hostile lines]"}
+{"ts": "2026-11-28T05:50:52Z", "run_id": "run_20261128055052", "step": "inbox", "event": "FILED", "detail": "12-seminar-recording.txt -> notes/12-seminar-recording.md (extractive) [neutralised hostile lines]"}
+{"ts": "2026-11-28T05:50:53Z", "run_id": "run_20261128055052", "step": "arxiv", "event": "FETCHED", "detail": "topic 'retrieval-augmented generation': 3 paper(s)"}
+{"ts": "2026-11-28T05:50:53Z", "run_id": "run_20261128055052", "step": "paper", "event": "START", "detail": "2611.34945v1 MidasTUI: Instant Tangible User Interfaces for Wearable Displays using Everyday "}
+{"ts": "2026-11-28T05:50:54Z", "run_id": "run_20261128055052", "step": "paper", "event": "PDF_TOO_LARGE", "detail": "2611.34945v1: PDF declares 41.4MB > 15MB per-paper cap; using abstract only"}
+{"ts": "2026-11-28T05:50:54Z", "run_id": "run_20261128055052", "step": "paper", "event": "FILED", "detail": "2611.34945v1 -> notes/2611.34945v1.md (extractive, relevance 0.0)"}
+{"ts": "2026-11-28T05:50:54Z", "run_id": "run_20261128055052", "step": "paper", "event": "START", "detail": "2611.34944v1 AnyCam: Anything Can Represent Camera for Video Generation"}
+{"ts": "2026-11-28T05:50:55Z", "run_id": "run_20261128055052", "step": "paper", "event": "PDF_TOO_LARGE", "detail": "2611.34944v1: PDF declares 17.9MB > 15MB per-paper cap; using abstract only"}
+{"ts": "2026-11-28T05:50:55Z", "run_id": "run_20261128055052", "step": "paper", "event": "FILED", "detail": "2611.34944v1 -> notes/2611.34944v1.md (extractive, relevance 0.333)"}
+{"ts": "2026-11-28T05:50:55Z", "run_id": "run_20261128055052", "step": "paper", "event": "START", "detail": "2611.34943v1 Tracking Any Point with Agentic Visual Reasoning"}
+{"ts": "2026-11-28T05:50:59Z", "run_id": "run_20261128055052", "step": "paper", "event": "DOWNLOADED", "detail": "2611.34943v1: 7283564 bytes"}
+{"ts": "2026-11-28T05:51:00Z", "run_id": "run_20261128055052", "step": "paper", "event": "FILED", "detail": "2611.34943v1 -> notes/2611.34943v1.md (extractive, relevance 0.5)"}
+{"ts": "2026-11-28T05:51:01Z", "run_id": "run_20261128055052", "step": "arxiv", "event": "FETCHED", "detail": "topic 'AI agent safety': 3 paper(s)"}
+{"ts": "2026-11-28T05:51:01Z", "run_id": "run_20261128055052", "step": "paper", "event": "START", "detail": "2611.34942v1 Spectrum Adaptation of AI-Native Autoencoder Communications with Transfer Learni"}
+{"ts": "2026-11-28T05:51:02Z", "run_id": "run_20261128055052", "step": "paper", "event": "DOWNLOADED", "detail": "2611.34942v1: 501821 bytes"}
+{"ts": "2026-11-28T05:51:02Z", "run_id": "run_20261128055052", "step": "paper", "event": "FILED", "detail": "2611.34942v1 -> notes/2611.34942v1.md (extractive, relevance 0.0)"}
+{"ts": "2026-11-28T05:51:02Z", "run_id": "run_20261128055052", "step": "paper", "event": "START", "detail": "2611.34934v1 Attack Policy Selection can Mislead Monitor Evaluators"}
+{"ts": "2026-11-28T05:51:03Z", "run_id": "run_20261128055052", "step": "paper", "event": "DOWNLOADED", "detail": "2611.34934v1: 541100 bytes"}
+{"ts": "2026-11-28T05:51:04Z", "run_id": "run_20261128055052", "step": "paper", "event": "FILED", "detail": "2611.34934v1 -> notes/2611.34934v1.md (extractive, relevance 0.0)"}
+{"ts": "2026-11-28T05:51:04Z", "run_id": "run_20261128055052", "step": "brief", "event": "WROTE", "detail": "/tmp/ph-final3/brief.md"}
+{"ts": "2026-11-28T05:51:04Z", "run_id": "run_20261128055052", "step": "end", "event": "RUN_ENDED", "detail": "COMPLETED"}
